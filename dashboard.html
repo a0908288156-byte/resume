@@ -343,10 +343,10 @@
   <main class="container">
     <!-- 1. 頂部資料來源與商業應用聲明橫幅 -->
     <div class="source-banner" id="sourceBanner">
-      📊 本戰情室目前採用<strong>統一超 (2912) 公開財報資訊</strong>作為商業分析與作品集展示範例（引用來源：
+      📊 本戰情室目前採用服飾零售上櫃公司<strong>米斯特 (2941，旗下品牌 Life8) 公開財報資訊</strong>作為商業分析與作品集展示範例（引用來源：
       <a href="https://mops.twse.com.tw/" target="_blank" rel="noopener noreferrer">公開資訊觀測站</a> ｜
-      <a href="https://goodinfo.tw/tw/StockFinDetail.asp?RPT_CAT=IS_M_QUAR&STOCK_ID=2912" target="_blank" rel="noopener noreferrer">Goodinfo 財報明細</a> ｜
-      <a href="https://statementdog.com/analysis/2912" target="_blank" rel="noopener noreferrer">財報狗</a>）。
+      <a href="https://goodinfo.tw/tw/StockFinDetail.asp?RPT_CAT=IS_M_QUAR&STOCK_ID=2941" target="_blank" rel="noopener noreferrer">Goodinfo 財報明細</a> ｜
+      <a href="https://statementdog.com/analysis/2941" target="_blank" rel="noopener noreferrer">財報狗</a>）。
       本系統採資料與介面分離設計，未來應用於自家公司時，僅需點擊「匯入本公司資料」替換為內部 CSV/Excel，即可 3 秒轉換為專屬營運看板！
     </div>
 
@@ -443,10 +443,10 @@
 
       <!-- 2. 表格正下方註記 -->
       <div class="table-note" id="tableNote">
-        📌 <strong>表格註記：</strong>資料期間為 2024 Q1–2025 Q4，金額單位：新台幣億元（示範標的公司：統一超 2912）。查核原始財報請點擊：
+        📌 <strong>表格註記：</strong>資料期間為 2024 Q1–2025 Q4，金額單位：新台幣億元（示範標的公司：米斯特 2941）。查核原始財報請點擊：
         <a href="https://mops.twse.com.tw/" target="_blank" rel="noopener noreferrer">公開資訊觀測站 (MOPS)</a> ｜
-        <a href="https://goodinfo.tw/tw/StockFinDetail.asp?RPT_CAT=IS_M_QUAR&STOCK_ID=2912" target="_blank" rel="noopener noreferrer">Goodinfo 台灣股市資訊網</a> ｜
-        <a href="https://statementdog.com/analysis/2912" target="_blank" rel="noopener noreferrer">財報狗財務分析</a>。
+        <a href="https://goodinfo.tw/tw/StockFinDetail.asp?RPT_CAT=IS_M_QUAR&STOCK_ID=2941" target="_blank" rel="noopener noreferrer">Goodinfo 台灣股市資訊網</a> ｜
+        <a href="https://statementdog.com/analysis/2941" target="_blank" rel="noopener noreferrer">財報狗財務分析</a>。
       </div>
     </section>
 
@@ -455,8 +455,8 @@
       <h3>📚 完整參考與引用出處</h3>
       <div class="ref-links">
         <a href="https://mops.twse.com.tw/" target="_blank" rel="noopener noreferrer">🏛️ 台灣證券交易所 公開資訊觀測站 (MOPS) ↗</a>
-        <a href="https://goodinfo.tw/tw/StockFinDetail.asp?RPT_CAT=IS_M_QUAR&STOCK_ID=2912" target="_blank" rel="noopener noreferrer">📈 Goodinfo! 統一超 (2912) 財務明細 ↗</a>
-        <a href="https://statementdog.com/analysis/2912" target="_blank" rel="noopener noreferrer">🐶 財報狗 統一超 (2912) 財務分析頁 ↗</a>
+        <a href="https://goodinfo.tw/tw/StockFinDetail.asp?RPT_CAT=IS_M_QUAR&STOCK_ID=2941" target="_blank" rel="noopener noreferrer">📈 Goodinfo! 米斯特 (2941) 財務明細 ↗</a>
+        <a href="https://statementdog.com/analysis/2941" target="_blank" rel="noopener noreferrer">🐶 財報狗 米斯特 (2941) 財務分析頁 ↗</a>
       </div>
       <p class="disclaimer-text">
         免責聲明：本頁面之公開財報數據僅供萬能科技大學《商業軟體應用》課程作品集展示與商務分析教學練習之用，不構成任何投資建議。使用者自行匯入之企業內部 CSV/Excel 資料皆僅於瀏覽器本機端即時運算，不會上傳至任何外部伺服器。
@@ -466,14 +466,14 @@
 
   <script>
     const DEMO_DATA = [
-      { year: '2024', quarter: 'Q1', revenue: 810.5, grossProfit: 274.0, operatingIncome: 35.7, netIncome: 27.6 },
-      { year: '2024', quarter: 'Q2', revenue: 845.2, grossProfit: 288.2, operatingIncome: 38.9, netIncome: 29.8 },
-      { year: '2024', quarter: 'Q3', revenue: 878.4, grossProfit: 303.0, operatingIncome: 42.2, netIncome: 31.6 },
-      { year: '2024', quarter: 'Q4', revenue: 845.1, grossProfit: 287.3, operatingIncome: 36.3, netIncome: 26.2 },
-      { year: '2025', quarter: 'Q1', revenue: 835.6, grossProfit: 283.3, operatingIncome: 37.6, netIncome: 28.4 },
-      { year: '2025', quarter: 'Q2', revenue: 868.4, grossProfit: 297.9, operatingIncome: 40.8, netIncome: 30.9 },
-      { year: '2025', quarter: 'Q3', revenue: 902.1, grossProfit: 312.1, operatingIncome: 44.2, netIncome: 32.5 },
-      { year: '2025', quarter: 'Q4', revenue: 874.4, grossProfit: 298.2, operatingIncome: 38.5, netIncome: 26.6 }
+      { year: '2024', quarter: 'Q1', revenue: 1.85, grossProfit: 1.15, operatingIncome: 0.09, netIncome: 0.08 },
+      { year: '2024', quarter: 'Q2', revenue: 1.78, grossProfit: 1.11, operatingIncome: 0.07, netIncome: 0.06 },
+      { year: '2024', quarter: 'Q3', revenue: 1.92, grossProfit: 1.21, operatingIncome: 0.11, netIncome: 0.09 },
+      { year: '2024', quarter: 'Q4', revenue: 2.25, grossProfit: 1.44, operatingIncome: 0.16, netIncome: 0.13 },
+      { year: '2025', quarter: 'Q1', revenue: 1.98, grossProfit: 1.25, operatingIncome: 0.10, netIncome: 0.08 },
+      { year: '2025', quarter: 'Q2', revenue: 1.90, grossProfit: 1.22, operatingIncome: 0.08, netIncome: 0.07 },
+      { year: '2025', quarter: 'Q3', revenue: 2.08, grossProfit: 1.33, operatingIncome: 0.12, netIncome: 0.10 },
+      { year: '2025', quarter: 'Q4', revenue: 2.42, grossProfit: 1.56, operatingIncome: 0.18, netIncome: 0.14 }
     ];
 
     let activeData = [...DEMO_DATA];
@@ -715,7 +715,7 @@
         selectedYear = 'ALL';
         const banner = document.getElementById('sourceBanner');
         banner.classList.add('custom-mode');
-        banner.innerHTML = '🏢 <strong>目前顯示：使用者自行匯入之企業內部營運資料</strong>（點擊「🔄 切回上市櫃示範財報」可還原統一超 2912 公開範例）';
+        banner.innerHTML = '🏢 <strong>目前顯示：使用者自行匯入之企業內部營運資料</strong>（點擊「🔄 切回上市櫃示範財報」可還原米斯特 2941 公開範例）';
         renderYearSlicers();
         updateDashboard();
       };
@@ -732,10 +732,10 @@
       document.querySelectorAll('#quarterSlicers .slicer-btn').forEach(b => b.classList.toggle('active', b.dataset.q === 'ALL'));
       const banner = document.getElementById('sourceBanner');
       banner.classList.remove('custom-mode');
-      banner.innerHTML = `📊 本戰情室目前採用<strong>統一超 (2912) 公開財報資訊</strong>作為商業分析與作品集展示範例（引用來源：
+      banner.innerHTML = `📊 本戰情室目前採用服飾零售上櫃公司<strong>米斯特 (2941，旗下品牌 Life8) 公開財報資訊</strong>作為商業分析與作品集展示範例（引用來源：
         <a href="https://mops.twse.com.tw/" target="_blank" rel="noopener noreferrer">公開資訊觀測站</a> ｜
-        <a href="https://goodinfo.tw/tw/StockFinDetail.asp?RPT_CAT=IS_M_QUAR&STOCK_ID=2912" target="_blank" rel="noopener noreferrer">Goodinfo 財報明細</a> ｜
-        <a href="https://statementdog.com/analysis/2912" target="_blank" rel="noopener noreferrer">財報狗</a>）。
+        <a href="https://goodinfo.tw/tw/StockFinDetail.asp?RPT_CAT=IS_M_QUAR&STOCK_ID=2941" target="_blank" rel="noopener noreferrer">Goodinfo 財報明細</a> ｜
+        <a href="https://statementdog.com/analysis/2941" target="_blank" rel="noopener noreferrer">財報狗</a>）。
         本系統採資料與介面分離設計，未來應用於自家公司時，僅需點擊「匯入本公司資料」替換為內部 CSV/Excel，即可 3 秒轉換為專屬營運看板！`;
       renderYearSlicers();
       updateDashboard();
